@@ -1,0 +1,127 @@
+baseURL: "https://heramb-modugula.github.io/" 
+title: Heramb Modugula
+theme: PaperMod
+
+enableInlineShortcodes: true
+enableRobotsTXT: true
+pagination:
+  pagerSize: 20
+
+taxonomies:
+    tag: tags
+
+menu:
+    main:
+        - name: About
+          url: about/
+          weight: 1 
+        - name: Papers
+          url: papers/
+          weight: 2
+        - name: Data
+          url: data/
+          weight: 3 
+        - name: CV
+          url: CV.pdf
+          weight: 4
+
+params:
+    description: "This website hosts Heramb Modugula's research papers, books, course materials, data, curriculum vitae, and contact information."
+    author: Heramb Modugula
+    # googleAnalyticsID: "G-XXXXX"
+    DateFormat: "January 2006"
+    defaultTheme: dark
+    hideFooter: false
+    disableThemeToggle: false
+    ShowShareButtons: false
+    ShowReadingTime: false
+    disableSpecial1stPost: true
+    disableAnchoredHeadings: true
+    ShowPostNavLinks: false
+    ShowBreadCrumbs: false
+    ShowCodeCopyButtons: true
+    ShowAllPagesInArchive: false
+    MainSections: ["about","papers","cv"]
+    ShowToc: false
+    disableScrollToTop: true
+    TocOpen: true
+    ShowWordCount: false
+    UseHugoToc: true
+    comments: false
+    math: true
+    profileMode:
+          enabled: true
+          title: Heramb Modugula
+          subtitle: "I am a first-year PhD student supervised by Prof. Subramanian Ramamoorthy at the [Centre for AI in Assistive Autonomy](https://assistive-autonomy.ed.ac.uk) at the University of Edinburgh, United Kingdom. My research focuses on benchmarking and developing more robust and adaptive learning methods for robot manipulation in human-assistive settings. I also contribute to the centre’s modular kitchen research platform with multiple static and mobile manipulators."
+          imageUrl: "profile.jpeg"
+          imageWidth: 160
+          imageHeight: 160
+          buttons:
+            - name: About
+              url: about/
+            - name: Papers
+              url: papers/
+            - name: CV
+              url: cv.pdf
+            # - name: Data
+            #   url: data/
+            # - name: Books
+            #   url: books/
+            # - name: Courses
+            #   url: courses/
+            # - name: Tags
+            #   url: tags/
+            # - name: Archive
+            #   url: archive/
+            # - name: Blog
+            #   url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
+
+    socialIcons:
+        - name: Email
+          url: mailto:h.r.modugula@ed.ac.uk
+        - name: Website
+          url: https://assistive-autonomy.ed.ac.uk/project/heramb-modugula/
+        - name: GitHub
+          url: https://github.com/heramb-modugula
+        - name: LinkedIn
+          url: https://www.linkedin.com/in/heramb-modugula/
+        - name: Location
+          url: location/
+       # TOOD - Coming soon
+        # - name: Google Scholar
+        #   url: https://scholar.google.com/citations?user=cL23w-4AAAAJ
+        # - name: Twitter
+        #   url: https://x.com/pmichaillat
+        # - name: Bluesky
+        #   url: https://bsky.app/profile/pmichaillat.bsky.social 
+        # Not implemented
+        # - name: Substack
+        #   url: https://pmichaillat.substack.com
+        # - name: YouTube
+        #   url: https://www.youtube.com/@pmichaillat
+        # - name: Office Hours
+        #   url: officehours/
+        # - name: Zoom
+        #   url: https://www.zoom.us/my/igelfeld
+ 
+    assets:
+        disableScrollBarStyle: true
+    cover:
+        hiddenInList: false
+        hiddenInSingle: true
+    label:
+      text: "Heramb Modugula"
+      icon: favicon.ico
+      iconHeight: 18
+
+markup:
+    goldmark:
+        renderer:
+            unsafe: true
+    highlight:
+        guessSyntax: true
+        style: autumn 
+    tableOfContents:
+        endLevel: 2
+        ordered: false
+        startLevel: 2
